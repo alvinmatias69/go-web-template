@@ -1,0 +1,4 @@
+CREATE TABLE mst (
+       id BIGSERIAL PRIMARY KEY,
+       username VARCHAR(50) UNIQUE NOT NULL
+);
